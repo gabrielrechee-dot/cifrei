@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cifrei para Android</title>
+<link rel="icon" href="../icone.png">
+<link rel="stylesheet" href="../estilo.css">
+<style>
+label{display:block;font-weight:700;margin:24px 0 8px}
+input{width:100%;font:inherit;padding:14px 16px;border:2px solid var(--linha);border-radius:16px;color:var(--tinta)}
+input:focus{outline:3px solid #a9c6fb;border-color:var(--azul)}
+button{width:100%;font:inherit;font-weight:700;color:#fff;background:var(--azul);border:0;border-bottom:4px solid #1d52c4;border-radius:16px;padding:14px;margin-top:12px;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+progress{width:100%;height:16px;accent-color:var(--azul)}
+#aviso{min-height:1.6em;margin:12px 0}
+#aviso.erro{color:#b3261e;font-weight:700}
+ol{padding-left:24px}
+</style>
+</head>
+<body>
+<header><div class="miolo"><img src="../icone.png" alt=""><strong>Cifrei</strong></div></header>
+<main class="miolo">
+<h1>Cifrei para Android</h1>
+<p id="versao">Para Android 7 ou mais novo.</p>
+<form id="form">
+<label for="senha">Senha</label>
+<input id="senha" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+<button id="botao">Baixar</button>
+</form>
+<p id="aviso" role="status" aria-live="polite"></p>
+<progress id="barra" max="1" value="0" hidden></progress>
+<h2>Como instalar</h2>
+<ol>
+<li>Abra o arquivo <strong>Cifrei.apk</strong> quando terminar de baixar.</li>
+<li>Se o celular pedir, permita instalar apps desta fonte.</li>
+<li>Se aparecer "app desconhecido", toque em <strong>Mais detalhes</strong> e em <strong>Instalar mesmo assim</strong>.</li>
+</ol>
+<p>Já tem o Cifrei? Instale por cima: suas músicas e configurações continuam.</p>
+</main>
+<script src="baixar.js"></script>
+</body>
+</html>

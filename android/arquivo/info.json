@@ -1,0 +1,33 @@
+{
+ "versao": "1.1.0",
+ "build": "26123004",
+ "tamanho": 82508892,
+ "sal": "UPs4xXxil9Ud9RBKz+/Jsw==",
+ "voltas": 1000000,
+ "prova": {
+  "iv": "rTiEC0Ff/1UbIRBJ",
+  "dados": "Am6uLPC06oS8MffoTy+AfosdJ3q/rw=="
+ },
+ "partes": [
+  {
+   "nome": "26123004-0.bin",
+   "iv": "KKBDXONQvpoHVt3u"
+  },
+  {
+   "nome": "26123004-1.bin",
+   "iv": "0DL7WiwS0Hk83Vny"
+  },
+  {
+   "nome": "26123004-2.bin",
+   "iv": "O/6tVXE+cRrw/z+4"
+  },
+  {
+   "nome": "26123004-3.bin",
+   "iv": "1DpQkxU0SZfaWcnF"
+  },
+  {
+   "nome": "26123004-4.bin",
+   "iv": "uqZIaW0NrxLNPq9q"
+  }
+ ]
+}
